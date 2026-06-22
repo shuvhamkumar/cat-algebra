@@ -351,15 +351,15 @@ const slides = [
 
 { type:'content', part:'CORE THEORY', title:'Sum & product of roots (Vieta\u2019s)',
   body:`<p>This is the single most useful fact in CAT quadratics. If &alpha; and &beta; are the roots of a${v('x')}² + b${v('x')} + c = 0, then</p>
-  <div class="formula accent">&alpha; + &beta; = ${f('&minus;b','a')} &nbsp;&nbsp;&nbsp; &alpha;&beta; = ${f('c','a')}</div>
+  <div class="formula accent"><i class="v">&alpha;</i> + <i class="v">&beta;</i> = ${f('&minus;b','a')} &nbsp;&nbsp;&nbsp; <i class="v">&alpha;</i><i class="v">&beta;</i> = ${f('c','a')}</div>
   <p class="muted">Where it comes from: a${v('x')}²+b${v('x')}+c = a(${v('x')}&minus;&alpha;)(${v('x')}&minus;&beta;) = a${v('x')}² &minus; a(&alpha;+&beta;)${v('x')} + a&alpha;&beta;. Matching coefficients gives both results at once.</p>
   <div class="insight"><div class="lbl">&#9733; The CAT shortcut</div><p>You rarely need the actual roots. Most questions are built from the <b>sum S = &alpha;+&beta;</b> and <b>product P = &alpha;&beta;</b> only — so read them straight off the coefficients and never solve the quadratic at all.</p></div>` },
 
 { type:'content', part:'CORE THEORY', title:'The symmetric-function toolkit',
   body:`<p>Any symmetric expression in &alpha; and &beta; can be rebuilt from just <b>S = &alpha;+&beta;</b> and <b>P = &alpha;&beta;</b>. Memorise these — they convert almost every "find the value of…" question into arithmetic.</p>
-  <div class="formula">&alpha;² + &beta;² = S² &minus; 2P</div>
-  <div class="formula">&alpha;³ + &beta;³ = S³ &minus; 3PS</div>
-  <div class="formula">(&alpha; &minus; &beta;)² = S² &minus; 4P&nbsp;&nbsp;&rarr;&nbsp;&nbsp; |&alpha; &minus; &beta;| = ${f(rt('D'),'|a|')}</div>
+  <div class="formula"><i class="v">&alpha;</i>² + <i class="v">&beta;</i>² = S² &minus; 2P</div>
+  <div class="formula"><i class="v">&alpha;</i>³ + <i class="v">&beta;</i>³ = S³ &minus; 3PS</div>
+  <div class="formula">(<i class="v">&alpha;</i> &minus; <i class="v">&beta;</i>)² = S² &minus; 4P&nbsp;&nbsp;&rarr;&nbsp;&nbsp; |<i class="v">&alpha;</i> &minus; <i class="v">&beta;</i>| = ${f(rt('D'),'|a|')}</div>
   <div class="cols">
     <div class="card"><h4>Reciprocals</h4><p>${f('1','&alpha;')} + ${f('1','&beta;')} = ${f('S','P')}</p></div>
     <div class="card"><h4>Reciprocal squares</h4><p>${f('1','&alpha;²')} + ${f('1','&beta;²')} = ${f('S² &minus; 2P','P²')}</p></div>
